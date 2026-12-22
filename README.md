@@ -30,10 +30,6 @@ statistics, and computation.
 
 A digital home for my thoughts, studies and creations.
 
-| | |
-| :--- | :--- |
-| **Blog** — Thoughts & articles | **EverythingNotes** — Mathematical knowledge |
-| **Lab** — Interactive experiments | **Archive** — Digital collections |
 
 ### Languages & tools
 
@@ -45,7 +41,3 @@ A digital home for my thoughts, studies and creations.
 ![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white)
 
 ---
-
-<div align="center">
-  <i>Always learning, always building.</i>
-</div>
