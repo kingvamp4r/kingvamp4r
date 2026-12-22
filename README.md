@@ -1,6 +1,6 @@
 <div align="center">
 
-# Liyuan Liu · kv
+# Lucian LIU
 
 **Mathematics · Statistics · Computing**
 
