@@ -2,8 +2,6 @@
 
 # Lucian LIU
 
-**Mathematics · Statistics · Computing**
-
 Undergraduate at Northwestern Polytechnical University
 
 [Website](https://kingvamp.asia) · [Email](mailto:lucianlyliu@gmail.com)
